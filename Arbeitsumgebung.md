@@ -30,5 +30,5 @@ __DONE__
 
 __DONE__
 
-##Anmerkung:
+##Anmerkungen:
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben.
