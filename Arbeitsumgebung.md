@@ -29,7 +29,4 @@ __DONE__
    2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
 
 __DONE__
-##Das Projekt klonen
-[Projekt einrichten](https://github.com/ariogato/Koramu/wiki/Projekt-einrichten)
-
 
