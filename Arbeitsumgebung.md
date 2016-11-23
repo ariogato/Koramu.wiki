@@ -30,6 +30,6 @@ __DONE__
 
 __DONE__
 ##Das Projekt klonen
-[]
+[[Projekt einrichten|Projekt einrichten]
 
 
