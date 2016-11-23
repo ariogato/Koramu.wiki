@@ -23,10 +23,11 @@ __DONE__
    2. __"Generate"__ drücken und die Maus im grauen Feld unter der Progressbar, so lange "randomness" verlangt wird, bewegen.
    3. Einen __Passphrase__ eingeben um euren private Key (den ihr unter keinen Umständen weitergeben dürft!) zu schützen.
    4. Beide Keys __abspeichern__
-2. Euren __private key__ (i. d. R. der mit der Endung .ppk) zur Anwendung __"PAGEANT.EXE"__ hinzufügen <br/>(Linksklick aufs Taskssymbol -> Add Key)
-3. Euren __public key__ (den ihr problemlos weitergeben dürft) zu eurem __GitHub-Account__ hinzufügen:
+2. Euren __public key__ (den ihr problemlos weitergeben dürft) zu eurem __GitHub-Account__ hinzufügen:
    1. In euren Settings den Reiter __"SSH and GPG keys"__ auswählen -> Schaltfläche __"New SSH key"__
    2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
+
+### Anmerkung: Roman du musst noch reinschreiben wie man das mit SourceTree und diesen ganzen fancy Programmen macht
 
 __DONE__
 
