@@ -15,6 +15,21 @@ Hierbei bitte Visual Studio Community auswählen.
    * Desweiteren könnt ihr abhaken was ihr wollt. Es empfiehlt sich aber die default Einstellungen zu übernehmen.
 4. Schaltfläche "Installieren" anklicken. Let the magic begin!
 
+__DONE__
+
 ##Git einrichten
+1. Zuerst braucht ihr ein Paar Schlüssel. Um diese zu generieren bedient ihr euch des tollen Programmes "PUTTYGEN.EXE" der PuTTY-Reihe.
+   1. Zuerst gebt ihr in das kleine Textfeld unten rechts im Fenster 4096 ein (Anzahl der Bits im Schlüssel)
+   2. __"Generate"__ drücken und die Maus im grauen Feld unter der Progressbar, so lange "randomness" verlangt wird, bewegen.
+   3. Einen __Passphrase__ eingeben um euren private Key (den ihr unter keinen Umständen weitergeben dürft!) zu schützen.
+   4. Beide Keys __abspeichern__
+2. Euren __private key__ (i. d. R. der mit der Endung .ppk) zur Anwendung __"PAGEANT.EXE"__ hinzufügen <br/>(Linksklick aufs Taskssymbol -> Add Key)
+3. Euren __public key__ (den ihr problemlos weitergeben dürft) zu eurem __GitHub-Account__ hinzufügen:
+   1. In euren Settings den Reiter __"SSH and GPG keys"__ auswählen -> Schaltfläche __"New SSH key"__
+   2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
+
+__DONE__
+##Das Projekt klonen
+[]
 
 
