@@ -5,7 +5,7 @@ Am unkompliziertesten ist es `git clone https://github.com/ariogato/Koramu.git` 
 Außerdem gibt es noch gefühlt tausend andere Wege wie man das erreichen kann (z.B. durch SourceTree)
 
 __Wichtig zu beachten:__
-Es gibt zwei URLs, man zum Klonen nutzen kann:
+Es gibt zwei URLs, die man zum Klonen nutzen kann:
   * über __SSH__ klonen: `git@github.com:ariogato/Koramu.git`
   * über __HTTPS__ klonen: `https://github.com/ariogato/Koramu.git`
 
