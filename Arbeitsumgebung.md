@@ -13,5 +13,8 @@ Hierbei bitte Visual Studio Community auswählen.
    * Programmiersprachen -> Visual C++ -> Allgemeine Tools für Visual C++ 2015 
    * Häufig verwendete Tools -> Alles (außer Git für Windows, falls ihr es schon habt)
    * Desweiteren könnt ihr abhaken was ihr wollt. Es empfiehlt sich aber die default Einstellungen zu übernehmen.
+4. Schaltfläche "Installieren" anklicken. Let the magic begin!
+
+##Git einrichten
 
 
