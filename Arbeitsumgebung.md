@@ -26,15 +26,16 @@ Hierbei bitte Visual Studio Community auswählen.
    2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
 
 ##Sourcetree einrichten
-1. Sofern noch nicht geschehen, erstellt euch bitte einen kostenlosen Sourcetree bzw. Atlassion Account. Bei der      Installation von Sourcetree werdet ihr dazu aufgefordert.
+1. Sofern noch nicht geschehen, erstellt euch bitte einen kostenlosen Sourcetree bzw. Atlassion Account. Bei der                     Installation von Sourcetree werdet ihr dazu aufgefordert.
 2. Informationen, wie euer Private Key in Sourcetree zur Verfügung steht, findet ihr [hier]
    (https://www.sourcetreeapp.com/faq/)  unter 'How do I set up SSH keys for authentication?' ab Schritt 7.
-3. Öffnet Sourcetree und klickt oben auf Klonen/Neu.
-4. Im Dialog gebt unter Source Pfad / URL den Link zum Repository ein: ***Link zu diesem Repo rausfinden***
-Unter Projektarchiv Typ muss stehen Dies ist ein Git Repository. Anderenfalls klickt auf Details, um die Fehlerbeschreibung zu sehen.
+3. Öffnet Sourcetree und klickt oben auf _Klonen/Neu_.
+4. Im Dialog gebt unter _Source Pfad / URL_ den Link zum Repository ein: ***Link zu diesem Repo rausfinden***
+   Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfalls klickt auf Details, um die                                      Fehlerbeschreibung zu sehen.
 5. Erstellt einen neuen Ordner, in den das Repository geklont wird - z.B. koramu.
-6. Gebt in Sourcetree unter Zielpfad eben diesen Pfad an.
-7. Klickt auf Klonen. Es werden nun alle Projektdateien vom Git-Server auf euren PC geladen.
+6. Gebt in Sourcetree unter `Zielpfad` eben diesen Pfad an.
+7. Klickt auf _Klonen_. Es werden nun alle Projektdateien vom Git-Server auf euren PC geladen.
 
 ##Anmerkungen:
-Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. (Roman hofft sein Eintrag zu Sourcetree einrichten ist hilfreich)
+Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. 
+(Roman hofft sein Eintrag zu Sourcetree einrichten ist hilfreich)
