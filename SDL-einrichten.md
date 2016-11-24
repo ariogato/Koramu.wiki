@@ -21,7 +21,7 @@ Auf __Neu..__ klicken
 >7. Folgende Werte eingeben:
     * Name: __SDL2__
     * Wert: _der Pfad zum Ordner "SDL2-2.0.5"_ 
->8. Ok und gleich darauf nochmal im anderen Fenster
+>8. Ok
 
 ***
 
