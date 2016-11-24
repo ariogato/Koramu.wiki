@@ -9,6 +9,18 @@ Nun muss eine Systemvariable erstellt werden, damit Visual Studio weiß unter we
 Es bestünde auch die Möglichkeit nur den Pfad an Visual Studio zu übergeben, jedoch entstehen dadurch zahlreiche Komplikationen.
 
 Die Systemvariable soll __`SDL2`__ heißen und soll auf den __SDL-Ordner__ zeigen.
-
+***
 ###So wird sie angelegt:
-1. 
+>1. __Systemsteuerung__ aufrufen
+>2. __System und Sicherheit__ auswählen
+>3. __System__
+>4. Am linken Rand des Fensters __Erweiterte Systemeinstellungen__ aufrufen
+>5. Schaltfläche ganz unten, __Umgebungsvariablen...__
+>6. Nun werden zwei Teile angezeigt (Benutzervariablen & Systemvariablen); wir wollen eine _Systemvariable_.<br/>
+Auf __Neu.._ klicken
+>7. Folgende Werte eingeben:
+    * Name: __SDL2__
+    * Wert: _der Pfad zum Ordner "SDL2-2.0.5"_ 
+>8. Ok und gleich darauf nochmal im anderen Fenster
+***
+__Hinweis:__ Höchstwahrscheinlich müsst ihr Visual Studio das ein oder andere Mal neustarten, damit alles funktioniert.
