@@ -22,5 +22,7 @@ Auf __Neu.._ klicken
     * Name: __SDL2__
     * Wert: _der Pfad zum Ordner "SDL2-2.0.5"_ 
 >8. Ok und gleich darauf nochmal im anderen Fenster
+
 ***
+
 __Hinweis:__ Höchstwahrscheinlich müsst ihr Visual Studio das ein oder andere Mal neustarten, damit alles funktioniert.
