@@ -9,5 +9,5 @@ Es gibt zwei URLs, die man zum Klonen nutzen kann:
   * über __HTTPS__ klonen: `https://github.com/ariogato/Koramu.git`
 
 ##Projekt in Visual Studio integrieren
-Sobald das Repository geklont wurde muss das Projekt nur noch mit Visual Studio geöffnet werden.
+Sobald das Repository geklont wurde, muss das Projekt nur noch mit Visual Studio geöffnet werden.
 Hierzu muss lediglich die Datei __"Koramu.sln"__ geöffnet werden
