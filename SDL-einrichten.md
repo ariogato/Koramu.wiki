@@ -17,7 +17,7 @@ Die Systemvariable soll __`SDL2`__ heißen und soll auf den __SDL-Ordner__ zeige
 >4. Am linken Rand des Fensters __Erweiterte Systemeinstellungen__ aufrufen
 >5. Schaltfläche ganz unten, __Umgebungsvariablen...__
 >6. Nun werden zwei Teile angezeigt (Benutzervariablen & Systemvariablen); wir wollen eine _Systemvariable_.<br/>
-Auf __Neu.._ klicken
+Auf __Neu..__ klicken
 >7. Folgende Werte eingeben:
     * Name: __SDL2__
     * Wert: _der Pfad zum Ordner "SDL2-2.0.5"_ 
