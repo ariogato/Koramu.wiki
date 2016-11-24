@@ -15,8 +15,6 @@ Hierbei bitte Visual Studio Community auswählen.
    * Desweiteren könnt ihr abhaken was ihr wollt. Es empfiehlt sich aber die default Einstellungen zu übernehmen.
 4. Schaltfläche "Installieren" anklicken. Let the magic begin!
 
-__DONE__
-
 ##Git einrichten
 1. Zuerst braucht ihr ein Paar Schlüssel. Um diese zu generieren bedient ihr euch des tollen Programmes "PUTTYGEN.EXE" der PuTTY-Reihe.
    1. Zuerst gebt ihr in das kleine Textfeld unten rechts im Fenster 4096 ein (Anzahl der Bits im Schlüssel)
@@ -26,11 +24,6 @@ __DONE__
 2. Euren __public key__ (den ihr problemlos weitergeben dürft) zu eurem __GitHub-Account__ hinzufügen:
    1. In euren Settings den Reiter __"SSH and GPG keys"__ auswählen -> Schaltfläche __"New SSH key"__
    2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
-
-### Anmerkung: 
-Roman du musst noch reinschreiben wie man das mit SourceTree und diesen ganzen fancy Programmen macht
-
-__DONE__
 
 ##Anmerkungen:
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben.
