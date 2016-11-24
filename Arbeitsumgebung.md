@@ -27,14 +27,12 @@ Hierbei bitte Visual Studio Community auswählen.
 
 ##Sourcetree einrichten
 1. Sofern noch nicht geschehen, erstellt euch bitte einen kostenlosen Sourcetree bzw. Atlassion Account. Bei der                     Installation von Sourcetree werdet ihr dazu aufgefordert.
-2. Informationen, wie euer Private Key in Sourcetree zur Verfügung steht, findet ihr [hier]
-   (https://www.sourcetreeapp.com/faq/)  unter 'How do I set up SSH keys for authentication?' ab Schritt 7.
-3. Öffnet Sourcetree und klickt oben auf _Klonen/Neu_.
-4. Im Dialog gebt unter _Source Pfad / URL_ den Link zum Repository ein: ***Link zu diesem Repo rausfinden***
-   Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfalls klickt auf Details, um die                                      Fehlerbeschreibung zu sehen.
-5. Erstellt einen neuen Ordner, in den das Repository geklont wird - z.B. koramu.
-6. Gebt in Sourcetree unter `Zielpfad` eben diesen Pfad an.
-7. Klickt auf _Klonen_. Es werden nun alle Projektdateien vom Git-Server auf euren PC geladen.
+2. Öffnet Sourcetree und klickt oben auf _Klonen/Neu_.
+3. Im Dialog gebt unter _Source Pfad / URL_ den Link zum Repository ein: `git@github.com:ariogato/Koramu.git`<br/>
+Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfalls klickt auf Details, um die                                      Fehlerbeschreibung zu sehen.
+4. Erstellt einen neuen Ordner, in den das Repository geklont wird - z.B. koramu.
+5. Gebt in Sourcetree unter `Zielpfad` eben diesen Pfad an.
+6. Klickt auf _Klonen_. Es werden nun alle Projektdateien vom Git-Server auf euren PC geladen.
 
 ##Anmerkungen:
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. 
