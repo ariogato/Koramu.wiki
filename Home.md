@@ -1,2 +1,2 @@
 #Welcome to the Koramu wiki!
-(!)(https://github.com/unicorn.png)
+(!)[Einhorn](https://github.com/unicorn.png)
