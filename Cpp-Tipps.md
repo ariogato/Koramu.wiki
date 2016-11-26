@@ -45,4 +45,5 @@ void Foo::doSomething(int someValue)
 
 <br/>
 Sobald ihr __extra Dateien__ wie z.B. `iostream` einbeziehen (`#include`) wollt, müsst ihr das in der Headerdatei, unter der Zeile `#pragma once` machen.
+
 <br/>Bitte vergesst außerdem nicht eine kurze Beschreibung der Klasse anzuführen. (siehe unser [Ehrenkodex](https://github.com/ariogato/Koramu/wiki/Unser-Ehrenkodex#artikel-1-kommentare-im-code))
