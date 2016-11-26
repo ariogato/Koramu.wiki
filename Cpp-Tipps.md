@@ -1,5 +1,7 @@
 #Inhaltsverzeichnis
 * [Klassen erstellen](#klassen-erstellen)
+* [Vererbung](#vererbung)
+* [Abstrakte Klassen](#abstrakte-klassen)
 
 ## Klassen erstellen
 Die Klassen wird in __zwei Dateien__ aufgeteilt:
@@ -47,3 +49,68 @@ void Foo::doSomething(int someValue)
 Sobald ihr __extra Dateien__ wie z.B. `iostream` einbeziehen (`#include`) wollt, müsst ihr das in der Headerdatei, unter der Zeile `#pragma once` machen.
 
 <br/>Bitte vergesst außerdem nicht eine kurze Beschreibung der Klasse anzuführen. (siehe unser [Ehrenkodex](https://github.com/ariogato/Koramu/wiki/Unser-Ehrenkodex#artikel-1-kommentare-im-code))
+
+## Vererbung
+Vererbung wird in C++ ähnlich wie in Java implementiert. 
+
+<br/>Statt dem keyword `extends` in Java wird in C++ ein `:` verwendet.
+<br/>Desweiteren muss man in C++ angeben welchen __Zugriffsmodifikator__ (private, ...) die vererbten Sachen haben sollen. Dies wird folgendermaßen implementiert.
+
+<br/>Dieses Beispiel verwendet zwar nur Variablen, aber bei Funktion verhält es sich im Grunde genauso
+```
+class Base {
+private:      // private variablen werden nicht weitervererbt
+   int x;
+protected:    // protected variablen werden weitervererbt
+   int y;
+public:       // public variablen werden weitervererbt
+   int z;
+};
+
+class Derived : public Base {
+public: 
+    void print() {
+        z = 3;     // OK
+        y = 3;     // OK
+        x = 3;     // ERROR!
+    }
+};
+
+``` 
+
+## Abstrakte Klassen
+Das Prinzip einer abstrakten Klasse und warum wir sie brauchen sollte euch aus dem Informatikunterricht bekannt sein, deshalb werde ich nicht mehr darauf eingehen. Hier wird nur auf die Implementierung dieser eingegangen.
+<br/>Um eine abstrakte Klasse in Java zu erstellen muss man der Klasse lediglich das keyword `abstract` voranstellen. 
+<br/>In C++ ist das ein kleines bisschen komplizierter.
+
+<br/>Damit eine Klasse in C++ abstrakt sein kann muss sie mindestens eine "__rein virtuelle Funktion__" besitzen.
+
+<br/>Eine __virtuelle Funktion__(__keine__ _rein_ virtuelle) ist  - stark vereinfacht gesagt - __eine abstrakte Memberfunktion, die jedoch eine Definition besitzt und somit nicht in der abgeleiteten Klasse definiert werden muss__.(bitte benutzt diese Definition NIEMALS, denn sie ist im Grunde genommen so falsch wie ein Aussage nur sein kann)
+<br/>Das heißt im Umkehrschluss, dass jede _nicht virtuelle_ Memberfunktion __nicht__ in der abgeleiteten Klasse aufgerufen werden kann, ohne dass sie darin definiert wurde.
+<br/>Außerdem ist eine Klasse, die eine virtuelle Memberfunktion besitzen __nicht__ gleich abstrakt.
+
+<br/>Eine __rein virtuelle Funktion__ ist eine virtuelle Fuktion, die keine Definition besitzt und somit in der abgeleiteten Klasse definiert werden __muss__. Also im Prinzip eine uns aus Java bekannte abstrakte Methode.
+
+###Aber wie implementiert man das ganze?
+```
+// baseClass.h
+#pragma once
+
+class BaseClass
+{
+public:
+   void doSomething() {}      // eine normale Funktion. Muss in dieser Klasse definiert werden.
+   virtual void doThis() {}   // eine virtuelle Funktion. Muss ebenfalls in dieser Klasse definiert werden.
+   virtual void doThat() = 0; // eine rein virtuelle Funktion. Muss in der abgeleiteten Klasse definiert werden.
+};
+```
+```
+// derivedClass.h
+class DerivedClass : public BaseClass
+{
+public:
+   void doThat() {}
+};
+```
+
+<br/>Mir ist klar, dass das ein wenig unübersichtlich ist. Eine bessere Dokumentation findet ihr [hier](http://www.cplusplus.com/doc/tutorial/polymorphism/).
