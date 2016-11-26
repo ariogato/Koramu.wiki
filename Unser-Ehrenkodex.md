@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 * [Präambel](Präambel)
-* [Allgemeines](artikel-1-kommentare-im-code)
+* [Kommentare](#artikel-1-kommentare-im-code)
 
 ## Präambel
 Im Bewusstsein seiner Verantwortung vor Hr. Kutschenreuter und den Menschen,
