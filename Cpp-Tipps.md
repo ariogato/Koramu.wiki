@@ -1,5 +1,5 @@
 #Inhaltsverzeichnis
-[Klassen erstellen](#klassen-erstellen)
+* [Klassen erstellen](#klassen-erstellen)
 
 ## Klassen erstellen
 Die Klassen wird in __zwei Dateien__ aufgeteilt:
