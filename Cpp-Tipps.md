@@ -78,6 +78,8 @@ public:
 
 ``` 
 
+<br/>Eine bessere Dokumentation [hier](http://www.cplusplus.com/doc/tutorial/inheritance/).
+
 ## Abstrakte Klassen
 Das Prinzip einer abstrakten Klasse und warum wir sie brauchen sollte euch aus dem Informatikunterricht bekannt sein, deshalb werde ich nicht mehr darauf eingehen. Hier wird nur auf die Implementierung dieser eingegangen.
 <br/>Um eine abstrakte Klasse in Java zu erstellen muss man der Klasse lediglich das keyword `abstract` voranstellen. 
