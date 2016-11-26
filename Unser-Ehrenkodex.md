@@ -1,6 +1,6 @@
 # Inhaltsverzeichnis
 * [Präambel](Präambel)
-* [Allgemeines](§1-suizid)
+* [Allgemeines](artikel 1)
 
 ## Präambel
 Im Bewusstsein seiner Verantwortung vor Hr. Kutschenreuter und den Menschen,
@@ -8,3 +8,4 @@ von dem Willen beseelt, als gleichberechtigtes Glied in einem Informatik P-Semin
 Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzung des Teams vollendet. Damit gilt dieser Ehrernkodex für das gesamte Team.
 
 ## Artikel 1 _Kommentare im Code_
+1. Jeder Teilnehmer verpflichtet sich jede Zeile, sofern sinnvoll, so zu kommentieren, dass die anderen Teilnehmer genau nachvollziehen können was diese Zeile bewirkt.
