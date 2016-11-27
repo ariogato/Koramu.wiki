@@ -78,6 +78,8 @@ public:
 
 ``` 
 
+<br/>__Außerdem auch wichtig__: [Destruktor](#der-destruktor-muss-immer-virtuell-sein)
+
 <br/>Eine bessere Dokumentation [hier](http://www.cplusplus.com/doc/tutorial/inheritance/).
 
 ## Abstrakte Klassen
@@ -108,11 +110,34 @@ public:
 ```
 ```
 // derivedClass.h
+#include "baseClass.h"
+
 class DerivedClass : public BaseClass
 {
 public:
    void doThat() {}
 };
+```
+
+### Der Destruktor muss immer virtuell sein.
+<br/>Erklärung anhand der Klassen BaseClass und DerivedClass (erbt von BaseClass):
+<br/>
+```
+// main.cpp
+
+#include "baseClass.h"
+#include "derivedClass.h"
+
+int main()
+{
+   BaseClass* b = new DerivedClass();   // b ist ein pointer auf eine Instanz von DerivedClass
+                                        // Das können wir machen weil DerivedClass von BaseClass erbt (Polymorphie)
+
+   delete b;     // Wenn wir nun die Instanz löschen wollen wird jedoch nicht der Destruktor von DerivedClass, 
+                 // sondern der von BaseClass aufgerufen und das ist undefiniertes Verhalten. Ihr könnt euch bestimmt vorstellen warum das schlecht ist... 
+
+   return 0;
+}
 ```
 
 <br/>Mir ist klar, dass das ein wenig unübersichtlich ist. Eine bessere Dokumentation findet ihr [hier](http://www.cplusplus.com/doc/tutorial/polymorphism/).
