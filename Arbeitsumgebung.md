@@ -2,6 +2,7 @@
 * [Microsoft Visual Studio](https://www.visualstudio.com/free-developer-offers/)
 * [Sourcetree](https://www.atlassian.com/software/sourcetree) (oder irgendwas anderes für Git)
 * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+* [Violet UML](https://sourceforge.net/projects/violet/files/latest/download?source=files)
 
 ##Visual Studio installieren
 
@@ -35,6 +36,9 @@ Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfall
 5. Gebt in Sourcetree unter `Zielpfad` eben diesen Pfad an.
 6. Klickt auf _Klonen_. Es werden nun alle Projektdateien vom Git-Server auf euren PC geladen.
 
-##Anmerkungen:
+###Anmerkungen:
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. 
 (Roman hofft sein Eintrag zu Sourcetree einrichten ist hilfreich)
+
+##Violet UML
+Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladene Datei in einen Ordner eurer Wahl verschieben und es sollte funktionieren.
