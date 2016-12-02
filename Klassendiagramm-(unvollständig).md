@@ -1,4 +1,4 @@
-Erklärungen folgen
+Für Erklärungen siehe [Unsere Spielkonzepte](https://github.com/ariogato/Koramu/wiki/Unsere-Spielkonzepte).
 
-Bild folgt auch
+![Klassendiagramm](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Class.png)
 
