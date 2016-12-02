@@ -1,0 +1,17 @@
+# Inhaltsverzeichnis
+* [State Machine](#state-machine)
+
+# state machine
+
+Wir wollen, dass unser Spiel zwischen verschiedenen __Zuständen__ (z.B. Pause, Menü) unterscheiden kann und in der Folge auch die zustandsspezifischen Operationen duchführen kann.
+Hierzu muss unsere grundlegende Klasse `Game` eine Membervariable besitzen, die unsere ganzen Zustände verwaltet.
+
+![Klassendiagramm](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/state_machine_classes.png)
+
+Im Folgenden ein kleines Diagramm, das unser Konzept veranschaulichen soll:
+
+![basic diagram](https://cloud.githubusercontent.com/assets/10105808/20834886/d24ca9a4-b897-11e6-987b-7a9f12220b88.png)
+
+Die State machine wird als __Stapel__ implementiert (ja, du hast richtig gelesen, wir brauchen tatsächlich etwas, das wir in der Schule gelernt haben...). Der Einfachheit halber wurde auf die Trennung von Struktur und Inhalt verzichtet. Und ja die Ecken sind nicht abgerundet, passiert.
+
+![Stapel Struktur](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/states_stack.png)
