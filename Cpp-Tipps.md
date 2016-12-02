@@ -89,7 +89,7 @@ Das Prinzip einer abstrakten Klasse und warum wir sie brauchen sollte euch aus d
 
 <br/>Damit eine Klasse in C++ abstrakt sein kann muss sie mindestens eine "__rein virtuelle Funktion__" besitzen.
 
-<br/>Eine __virtuelle Funktion__(__keine__ _rein_ virtuelle) ist  - stark vereinfacht gesagt - __eine abstrakte Memberfunktion, die jedoch eine Definition besitzt und somit nicht in der abgeleiteten Klasse definiert werden muss__.(bitte benutzt diese Definition NIEMALS, denn sie ist im Grunde genommen so falsch wie ein Aussage nur sein kann)
+<br/>Eine __virtuelle Funktion__(__keine__ _rein_ virtuelle) ist  - stark vereinfacht gesagt - __eine abstrakte Memberfunktion, die jedoch eine Definition besitzt und somit nicht in der abgeleiteten Klasse definiert werden muss__.(bitte benutzt diese Definition NIEMALS, denn sie ist im Grunde genommen so falsch wie eine Aussage nur sein kann)
 <br/>Das heißt im Umkehrschluss, dass jede _nicht virtuelle_ Memberfunktion __nicht__ in der abgeleiteten Klasse aufgerufen werden kann, ohne dass sie darin definiert wurde.
 <br/>Außerdem ist eine Klasse, die eine virtuelle Memberfunktion besitzen __nicht__ gleich abstrakt.
 
