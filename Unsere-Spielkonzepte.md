@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 * [State Machine](#state-machine)
 
-# state machine
+# State Machine
 
 Wir wollen, dass unser Spiel zwischen verschiedenen __Zuständen__ (z.B. Pause, Menü) unterscheiden kann und in der Folge auch die zustandsspezifischen Operationen duchführen kann.
 Hierzu muss unsere grundlegende Klasse `Game` eine Membervariable besitzen, die unsere ganzen Zustände verwaltet.
