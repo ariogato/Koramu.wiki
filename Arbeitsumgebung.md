@@ -1,6 +1,6 @@
 ##Benötigte Software
 * [Microsoft Visual Studio](https://www.visualstudio.com/free-developer-offers/)
-* [Sourcetree](https://www.atlassian.com/software/sourcetree) (oder irgendwas anderes für Git)
+* [Sourcetree](https://www.atlassian.com/software/sourcetree) (oder irgendetwas anderes für Git)
 * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * [Violet UML](https://sourceforge.net/projects/violet/files/latest/download?source=files)
 
