@@ -1,6 +1,7 @@
 # Inhaltsverzeichnis
 * [Präambel](Präambel)
 * [Kommentare](#artikel-1-kommentare-im-code)
+* [Schreibstil](#artikel-2-schreibstil)
 
 ## Präambel
 Im Bewusstsein seiner Verantwortung vor Hr. Kutschenreuter und den Menschen,
@@ -11,3 +12,10 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 1. Jeder Teilnehmer ist verpflichtet jede Zeile des von ihm geschriebenen Codes, sofern sinnvoll, so zu kommentieren, dass die anderen Teilnehmer genau nachvollziehen können was diese Zeile bewirkt.
 2. Kommentare sind in deutscher Sprache zu verfassen.
 3. Der Text eines Kommentars ist mittels eines Tabulators einzurücken.
+
+## Artikel 2 _Schreibstil_
+1. 
+2. Methoden in Klassen sind grundsätzlich mittels zweier Zeilenumbrüche voneinander zu trennen.
+3. Jene Methoden in Klassen, die einem zusammengehörigen Zweck dienen oder in sonstiger Weise ähnlich sind, werden mit nur einem Zeilenumbruch voneinander getrennt.
+4. Geschweifte Klammern beanspruchen nur dann keine eigene Zeile, wenn die Definition des Elementes in der Zeile der Deklaration erfolgen kann.
+5. Für sämtliche Bezeichner ist die englische Sprache zu verwenden.
