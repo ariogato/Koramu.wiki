@@ -14,7 +14,7 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 3. Der Text eines Kommentars ist mittels eines Tabulators einzurücken.
 
 ## Artikel 2 _Schreibstil_
-1. 
+1. weggefallen
 2. Methoden in Klassen sind grundsätzlich mittels zweier Zeilenumbrüche voneinander zu trennen.
 3. Jene Methoden in Klassen, die einem zusammengehörigen Zweck dienen oder in sonstiger Weise ähnlich sind, werden mit nur einem Zeilenumbruch voneinander getrennt.
 4. Geschweifte Klammern beanspruchen nur dann keine eigene Zeile, wenn die Definition des Elementes in der Zeile der Deklaration erfolgen kann.
