@@ -2,7 +2,7 @@
 * [Microsoft Visual Studio](https://www.visualstudio.com/free-developer-offers/)
 * [Sourcetree](https://www.atlassian.com/software/sourcetree) (oder irgendetwas anderes für Git)
 * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
-* [Violet UML](https://sourceforge.net/projects/violet/files/latest/download?source=files)
+* [UMLet](http://www.umlet.com/umlet_14_2/umlet-standalone-14.2.zip)
 
 ##Visual Studio installieren
 
@@ -40,5 +40,5 @@ Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfall
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. 
 (Roman hofft sein Eintrag zu Sourcetree einrichten ist hilfreich)
 
-##Violet UML
-Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladene Datei in einen Ordner eurer Wahl verschieben und es sollte funktionieren.
+##UMLet
+Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladenen .zip-Ordner entpacken und die .exe Datei ausführen.
