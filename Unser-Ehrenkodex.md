@@ -2,6 +2,7 @@
 * [Präambel](Präambel)
 * [Kommentare](#artikel-1-kommentare-im-code)
 * [Schreibstil](#artikel-2-schreibstil)
+* [Git spezifisches](#artikel-3-git-spezifisches)
 
 ## Präambel
 Im Bewusstsein seiner Verantwortung vor Hr. Kutschenreuter und den Menschen,
@@ -19,3 +20,7 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 3. Jene Methoden in Klassen, die einem zusammengehörigen Zweck dienen oder in sonstiger Weise ähnlich sind, werden mit nur einem Zeilenumbruch voneinander getrennt.
 4. Geschweifte Klammern beanspruchen nur dann keine eigene Zeile, wenn die Definition des Elementes in der Zeile der Deklaration erfolgen kann.
 5. Für sämtliche Bezeichner ist die englische Sprache zu verwenden.
+
+## Artikel 3 _Git spezifisches_
+1. Einer Commit Nachricht ist, sofern vorhanden, die Nummer des bearbeiteten Tickets voranzustellen
+2. Commit Nachrichten sind in deutscher Sprache zu verfassen. 
