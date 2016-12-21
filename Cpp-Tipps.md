@@ -2,6 +2,7 @@
 * [Klassen erstellen](#klassen-erstellen)
 * [Vererbung](#vererbung)
 * [Abstrakte Klassen](#abstrakte-klassen)
+* [Namensräume](#namensräume)
 
 ## Klassen erstellen
 Die Klassen wird in __zwei Dateien__ aufgeteilt:
@@ -141,3 +142,34 @@ int main()
 ```
 
 <br/>Mir ist klar, dass das ein wenig unübersichtlich ist. Eine bessere Dokumentation findet ihr [hier](http://www.cplusplus.com/doc/tutorial/polymorphism/).
+
+## Namensräume
+Wir benutzen Namensräume oder `namespace`s um Klassen, Funktionen, etc. einem bestimmten etwas - einer Gruppierung - zuzuordnen.
+Dies machen wir in erster Linie um zu verhindern, dass es zwei oder mehr im Namen identische Funktionen, etc. gibt.
+__Bsp.:__
+```
+#include <iostream>
+
+using namespace std;
+
+ostream& put (char c);   //  Fehler: Diese Funktion gibt es schon im namespace std!!
+
+...
+
+```
+
+Um den Fehler im obigen Beispiel zu verhindern, machen wir folgendes:
+```
+#include <iostream>
+
+using namespace std;
+
+namespace myFunctions
+{
+   ostream& put(char c);    //  Kein Fehler: Wir sind im eigenen namespace
+};
+
+// So wird auf die Funktion zugegriffen
+myFunctions::put(100);
+
+```
