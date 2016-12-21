@@ -3,6 +3,7 @@
 * [Sourcetree](https://www.atlassian.com/software/sourcetree) (oder irgendetwas anderes für Git)
 * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * [UMLet](http://www.umlet.com/umlet_14_2/umlet-standalone-14.2.zip)
+* [Tiled](https://thorbjorn.itch.io/tiled/download/eyJleHBpcmVzIjoxNDgyMzU4NjA0LCJpZCI6Mjg3Njh9.Rr9C%2bpoI8oKVgB8oDoEHL36GGcc%3d)
 
 ##Visual Studio installieren
 
@@ -42,3 +43,6 @@ Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig 
 
 ##UMLet
 Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladenen .zip-Ordner entpacken und die .exe Datei ausführen.
+
+##Tiled
+Einfach irgendwo installieren und ihr seid good to go.
