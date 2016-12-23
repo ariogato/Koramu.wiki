@@ -3,6 +3,7 @@
 * [Kommentare](#artikel-1-kommentare-im-code)
 * [Schreibstil](#artikel-2-schreibstil)
 * [Git spezifisches](#artikel-3-git-spezifisches)
+* [Fehlermeldungen](#artikel-4-fehlermeldungen)
 
 ## Präambel
 Im Bewusstsein seiner Verantwortung vor Hr. Kutschenreuter und den Menschen,
@@ -24,3 +25,6 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 ## Artikel 3 _Git spezifisches_
 1. Einer Commit Nachricht ist, sofern vorhanden, die Nummer des bearbeiteten Tickets voranzustellen
 2. Commit Nachrichten sind in deutscher Sprache zu verfassen. 
+
+## Artikel 4 _Fehlermeldungen_
+1. 
