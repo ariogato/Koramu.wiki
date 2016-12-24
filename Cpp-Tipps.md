@@ -1,8 +1,11 @@
+# Eine tolle Übungsseite [hier](cpp.sh)
+
 #Inhaltsverzeichnis
 * [Klassen erstellen](#klassen-erstellen)
 * [Vererbung](#vererbung)
 * [Abstrakte Klassen](#abstrakte-klassen)
 * [Namensräume](#namensräume)
+* [Operatoren überladen](#operatoren-überladen)
 
 ## Klassen erstellen
 Die Klassen wird in __zwei Dateien__ aufgeteilt:
@@ -173,3 +176,70 @@ namespace myFunctions
 myFunctions::put(100);
 
 ```
+
+## Operatoren überladen
+Operatoren sind: +, -,  +=, &&, ->, ==, usw.
+Wir kennen schon das Prinzip von überladeten Funktionen aus dem Informatikunterricht. Das sind Funktionen, die den gleichen Namen haben, sich aber in den Parametern unterscheiden
+Bsp.:
+```
+#include <iostream>
+
+using namespace std;
+
+void foo() { cout << "keine Parameter"; }
+void foo(const char* s) { cout << s; }
+
+int main()
+{
+   foo();                     //  gibt aus: "keine Parameter"
+   foo("Ein Parameter");      //  gibt aus: "ein Parameter"
+}
+```
+
+Operatoren zu überladen ist eigentlich sehr ähnlich dazu, denn eine Operation mit einem Operator kann man auch in Form einer Funktion schreiben.
+Bsp.:
+```
+// in main
+string a = "Ko";
+string b = "ra";
+string c = "mu";
+
+a += b;
+a.operator+=(c);
+
+cout << a << endl;       //  gibt aus: "Koramu"
+```
+Anmerkung: Dies Funktioniert nicht direkt bei elementaren Datentypen.
+
+Also müssen wir um einen Operator für eine Klasse zu überladen nur eine neue Methode in dieser hinzufügen. (Der Operator gilt dann auch nur für die Klasse, in der er definiert wurde. i.e. Es gelten die klassischen Scope-Regeln)
+Diese Methode könnte ungefähr so aussehen.
+```
+#include <iostream>
+
+class foo
+{
+private:
+    int x;
+public:
+    foo(int y) : x(y) {}
+    void operator+=(const foo& f)      // const foo& ist eine Referenz auf den zweiten Summanden 
+    {
+        this->x += f.x;    
+    }
+        
+    int getX() { return this->x; }
+};
+
+int main()
+{
+    foo a(10);
+    foo b(20);
+    
+    a += b;
+    
+    std::cout << a.getX() << std::endl;    // gibt aus: 30
+    
+}
+```
+
+Hierbei muss man sich überlegen was der Operator zurückgeben soll und was er als Parameter nehmen soll. Dies ist immer fallspezifisch zu betrachten und kann manchmal verwirrend sein, also im Zweifelsfall StackOverflow oder Ario fragen.  
