@@ -1,5 +1,21 @@
 # Inhaltsverzeichnis
+* [Texturen](#texturen)
 * [Logging](#logging)
+
+## Texturen
+
+Für die Singleton-Klasse `TextureManager` existiert ein typedef: `TheTextureManager`
+Die Klasse kann Texturen __speichern__ und diese entsprechend __rendern__.
+
+* [Texturen in den TextureManager](#texturen-in-den-texturemanager-laden)
+
+### Texturen in den TextureManager laden
+Einfach die Funktion `TextureManager::load` aufrufen und die entsprechenden Parameter übergeben.
+
+__Parameterbeschreibung:__<br/>
+1. id (string): Eine Id für die Textur, mit der später auf die Textur zugegriffen wird<br/>
+2. fileName (string): Den __Pfad__ (nicht nur den Dateinamen) der .png-Datei<br/>
+3. renderer (SDL_Renderer*): Einfach `TheGame::Instance()->getRenderer()`<br/>
 
 ## Logging
 Wir haben eine Klasse `Logger`, auf die `Game` zwei Referenzen hat. Einmal für Fehlermeldungen und einmal für normale Logausgaben (`errorLog` & `standardLog`).
