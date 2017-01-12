@@ -179,7 +179,7 @@ myFunctions::put(100);
 
 ## Operatoren überladen
 Operatoren sind: +, -,  +=, &&, ->, ==, usw.
-Wir kennen schon das Prinzip von überladeten Funktionen aus dem Informatikunterricht. Das sind Funktionen, die den gleichen Namen haben, sich aber in den Parametern unterscheiden
+Wir kennen das Prinzip von überladenen Funktionen schon aus dem Informatikunterricht. Das sind Funktionen, die den gleichen Namen haben, sich aber in den Parametern unterscheiden
 Bsp.:
 ```
 #include <iostream>
