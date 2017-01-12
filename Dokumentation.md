@@ -7,7 +7,7 @@
 Für die Singleton-Klasse `TextureManager` existiert ein typedef: `TheTextureManager`
 Die Klasse kann Texturen __speichern__ und diese entsprechend __rendern__.
 
-* [Texturen in den TextureManager](#texturen-in-den-texturemanager-laden)
+* [Texturen in den TextureManager laden](#texturen-in-den-texturemanager-laden)
 
 ### Texturen in den TextureManager laden
 Einfach die Funktion `TextureManager::load` aufrufen und die entsprechenden Parameter übergeben.
