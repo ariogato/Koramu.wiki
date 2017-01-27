@@ -4,6 +4,7 @@
 * [Schreibstil](#artikel-2-schreibstil)
 * [Git spezifisches](#artikel-3-git-spezifisches)
 * [Fehlermeldungen](#artikel-4-fehlermeldungen)
+* [Problemlösungen](#artikel-5-problemlösungen)
 
 ## Präambel
 Im Bewusstsein seiner Verantwortung vor Hr. Kutschenreuter und den Menschen,
