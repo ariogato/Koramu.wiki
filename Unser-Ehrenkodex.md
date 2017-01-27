@@ -28,3 +28,6 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 
 ## Artikel 4 _Fehlermeldungen_
 1. 
+
+## Artikel 5 _Problemlösungen_
+1. Selbstmord ist kein Weg Probleme lösen. Verstöße werden mit Steinigung geahndet.
