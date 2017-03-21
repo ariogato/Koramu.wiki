@@ -4,7 +4,7 @@
 # State Machine
 
 Wir implementieren unser Spiel auf Basis einer __FSM (Finite State Machine)__.<br/>
-Das heißt, dass unser Spiel zwischen verschiedenen __Zuständen__ (z.B. Pause, Menü) unterscheiden kann und in der Folge auch die zustandsspezifischen Operationen duchführen wird.
+Das heißt, dass unser Spiel zwischen verschiedenen __Zuständen__ (z.B. Pause, Menü) unterscheiden kann und in der Folge auch die zustandsspezifischen Operationen durchführen wird.
 Hierzu muss unsere grundlegende Klasse `Game` eine Membervariable besitzen, die unsere ganzen Zustände verwaltet.
 
 ![Klassendiagramm](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/state_machine_classes.png)
