@@ -3,7 +3,7 @@
 
 # State Machine
 
-Wir implementieren under Spiel auf Basis einer __FSM (Finite State Machine)__.<br/>
+Wir implementieren unser Spiel auf Basis einer __FSM (Finite State Machine)__.<br/>
 Das heißt, dass unser Spiel zwischen verschiedenen __Zuständen__ (z.B. Pause, Menü) unterscheiden kann und in der Folge auch die zustandsspezifischen Operationen duchführen wird.
 Hierzu muss unsere grundlegende Klasse `Game` eine Membervariable besitzen, die unsere ganzen Zustände verwaltet.
 
