@@ -1,5 +1,6 @@
 # Inhaltsverzeichnis
 * [State Machine](#state-machine)
+* [Map](#map)
 
 # State Machine
 
@@ -16,3 +17,15 @@ Im Folgenden ein kleines Diagramm, das unser Konzept veranschaulichen soll:
 Die State machine wird als __Stapel__ implementiert (ja, du hast richtig gelesen, wir brauchen tatsächlich etwas, das wir in der Schule gelernt haben...). Der Einfachheit halber wurde auf die Trennung von Struktur und Inhalt verzichtet. Und ja die Ecken sind nicht abgerundet, passiert.
 
 ![Stapel Struktur](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/states_stack.png)
+
+# Map
+Unser Produkt ist ein 2D-Spiel. Zur Umsetzung der Map verwenden wir das Konzept einer Tile Map (in 64x64 große Bilder unterteilte Map). 
+Aus dem Klassendiagramm wird die Zusammensetzung unserer Map ersichtlich:
+
+![Map Struktur](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Environment_Classes.PNG)
+(Anmerkung: "GameState" verwaltet einen Stapel aus "Map"s)
+
+
+Das Rendern der Spielumgebung geschieht nach folgendem Schema: 
+
+![Rendern](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Rendern_Map.png)
