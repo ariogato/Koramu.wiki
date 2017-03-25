@@ -1,11 +1,11 @@
-##Benötigte Software
+## Benötigte Software
 * [Microsoft Visual Studio](https://www.visualstudio.com/free-developer-offers/)
 * [Sourcetree](https://www.atlassian.com/software/sourcetree) (oder irgendetwas anderes für Git)
 * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * [UMLet](http://www.umlet.com/umlet_14_2/umlet-standalone-14.2.zip)
 * [Tiled](https://thorbjorn.itch.io/tiled/download/eyJleHBpcmVzIjoxNDgyMzU4NjA0LCJpZCI6Mjg3Njh9.Rr9C%2bpoI8oKVgB8oDoEHL36GGcc%3d)
 
-##Visual Studio installieren
+## Visual Studio installieren
 
 1. Den Installer über diesen [Link](https://www.visualstudio.com/free-developer-offers/) herunterladen. <br/>
 Hierbei bitte Visual Studio Community auswählen.
@@ -17,7 +17,7 @@ Hierbei bitte Visual Studio Community auswählen.
    * Desweiteren könnt ihr abhaken was ihr wollt. Es empfiehlt sich aber die default Einstellungen zu übernehmen.
 4. Schaltfläche "Installieren" anklicken. Let the magic begin!
 
-##Git einrichten
+## Git einrichten
 1. Zuerst braucht ihr ein Paar Schlüssel. Um diese zu generieren bedient ihr euch des tollen Programmes "PUTTYGEN.EXE" der PuTTY-Reihe.
    1. Zuerst gebt ihr in das kleine Textfeld unten rechts im Fenster 4096 ein (Anzahl der Bits im Schlüssel)
    2. __"Generate"__ drücken und die Maus im grauen Feld unter der Progressbar, so lange "randomness" verlangt wird, bewegen.
@@ -27,7 +27,7 @@ Hierbei bitte Visual Studio Community auswählen.
    1. In euren Settings den Reiter __"SSH and GPG keys"__ auswählen -> Schaltfläche __"New SSH key"__
    2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
 
-##Sourcetree einrichten
+## Sourcetree einrichten
 1. Sofern noch nicht geschehen, erstellt euch bitte einen kostenlosen Sourcetree bzw. Atlassion Account. Bei der                     Installation von Sourcetree werdet ihr dazu aufgefordert.
 2. Ihr müsst noch dafür sorgen, dass euer Key in Sourcetree zur Verfügung steht. Damit ihr nicht jedes mal manuell den Key laden müsst befolgt die Anweisungen [auf dieser Website](http://www.fragenportal.eu/putty-systemstart-pageant-autostart/) (Im Video unten wird es auch nochmal ganz gut erklärt).
 2. Öffnet Sourcetree und klickt oben auf _Klonen/Neu_.
@@ -37,12 +37,12 @@ Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfall
 5. Gebt in Sourcetree unter `Zielpfad` eben diesen Pfad an.
 6. Klickt auf _Klonen_. Es werden nun alle Projektdateien vom Git-Server auf euren PC geladen.
 
-###Anmerkungen:
+### Anmerkungen:
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. 
 (Roman hofft sein Eintrag zu Sourcetree einrichten ist hilfreich)
 
-##UMLet
+## UMLet
 Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladenen .zip-Ordner entpacken und die .exe Datei ausführen.
 
-##Tiled
+## Tiled
 Einfach irgendwo installieren und ihr seid good to go.
