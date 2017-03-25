@@ -1,6 +1,6 @@
 # Eine tolle Übungsseite [hier](http://www.cpp.sh)
 
-#Inhaltsverzeichnis
+# Inhaltsverzeichnis
 * [Klassen erstellen](#klassen-erstellen)
 * [Vererbung](#vererbung)
 * [Abstrakte Klassen](#abstrakte-klassen)
@@ -99,7 +99,7 @@ Das Prinzip einer abstrakten Klasse und warum wir sie brauchen sollte euch aus d
 
 <br/>Eine __rein virtuelle Funktion__ ist eine virtuelle Fuktion, die keine Definition besitzt und somit in der abgeleiteten Klasse definiert werden __muss__. Also im Prinzip eine uns aus Java bekannte abstrakte Methode.
 
-###Aber wie implementiert man das ganze?
+### Aber wie implementiert man das ganze?
 ```
 // baseClass.h
 #pragma once
