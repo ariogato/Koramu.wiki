@@ -7,9 +7,8 @@
 
 ## Visual Studio installieren
 
-1. Den Installer über diesen [Link](https://www.visualstudio.com/free-developer-offers/) herunterladen. <br/>
+1. Den Installer über diesen [Link](https://www.visualstudio.com/free-developer-offers/) herunterladen. 
 Hierbei bitte Visual Studio Community auswählen.
-<br/>
 2. Die benutzerdefinierte Installation auswählen.
 3. Folgende Features auswählen:<br/>
    * Programmiersprachen -> Visual C++ -> Allgemeine Tools für Visual C++ 2015 
