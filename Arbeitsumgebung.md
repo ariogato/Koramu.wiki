@@ -38,7 +38,7 @@ Unter _Projektarchiv Typ_ muss stehen _Dies ist ein Git Repository_. Anderenfall
 
 ### Anmerkungen:
 Ich habe keine Ahnung wie und was man für SourceTree machen muss, da ich wenig bis gar nicht damit arbeite. Hierzu kann Roman bestimmt einige Hinweise, Ratschläge, etc. geben. 
-(Roman hofft sein Eintrag zu Sourcetree einrichten ist hilfreich)
+(Roman hofft sein Eintrag "Sourcetree einrichten" ist hilfreich)
 
 ## UMLet
 Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladenen .zip-Ordner entpacken und die .exe Datei ausführen.
