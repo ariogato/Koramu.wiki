@@ -32,3 +32,4 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 
 ## Artikel 5 _Problemlösungen_
 1. Selbstmord ist kein Weg Probleme lösen. Verstöße werden mit Steinigung geahndet.
+2. "If it ain't broke, don't fix it!", wie der Russe sagt.
