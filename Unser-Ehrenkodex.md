@@ -3,7 +3,7 @@
 * [Kommentare](#artikel-1-kommentare-im-code)
 * [Schreibstil](#artikel-2-schreibstil)
 * [Git spezifisches](#artikel-3-git-spezifisches)
-* [Fehlermeldungen](#artikel-4-fehlermeldungen)
+* [Protokollierung](#artikel-4-protokollierung)
 * [Problemlösungen](#artikel-5-problemlösungen)
 
 ## Präambel
@@ -27,8 +27,13 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 1. Einer Commit Nachricht ist, sofern vorhanden, die Nummer des bearbeiteten Tickets voranzustellen
 2. Commit Nachrichten sind in deutscher Sprache zu verfassen. 
 
-## Artikel 4 _Fehlermeldungen_
-1. 
+## Artikel 4 _Protokollierung_
+1. Protokollnachrichten sind in deutscher Sprache zu verfassen.
+2. Protokollnachrichten sind möglichst kurz zu halten.
+3. Auf die betreffende Funktion ist mittels folgender Syntax Bezug zu nehmen:<br/>
+__"Klassenname::methodenname():\n\t"__
+4. Ein Fehlerprotokoll ist genau dann zu schreiben, wenn ein Fehler auftritt.
+5. In der Klasse "Game" sind Fehlerausgaben über die Konsole zu erledigen.
 
 ## Artikel 5 _Problemlösungen_
 1. Selbstmord ist kein Weg Probleme lösen. Verstöße werden mit Steinigung geahndet.
