@@ -6,6 +6,7 @@
 * [Abstrakte Klassen](#abstrakte-klassen)
 * [Namensräume](#namensräume)
 * [Operatoren überladen](#operatoren-überladen)
+* [Forward Declaration](#forward-declaration)
 
 ## Klassen erstellen
 Die Klassen wird in __zwei Dateien__ aufgeteilt:
@@ -243,3 +244,16 @@ int main()
 ```
 
 Hierbei muss man sich überlegen was der Operator zurückgeben soll und was er als Parameter nehmen soll. Dies ist immer fallspezifisch zu betrachten und kann manchmal verwirrend sein, also im Zweifelsfall StackOverflow oder Ario fragen.  
+
+## Forward Declaration
+
+http://cpp-tip-of-the-day.blogspot.de/2013/11/forward-declarations-vs-includes-in.html
+
+__Summary__<br/>
+These are the basic rules for inclusion:
+* include the headers of classes you inherit from
+* always include the headers of the STL containers
+* forward declare the types of static variables
+* forward declare the types of the variables held by reference or by pointer
+* include the header of all variables held by value
+* forward declare the function parameter types and the function return types
