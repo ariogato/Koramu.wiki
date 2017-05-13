@@ -36,5 +36,5 @@ __"Klassenname::methodenname():\n\t"__
 5. In der Klasse "Game" sind Fehlerausgaben über die Konsole zu erledigen.
 
 ## Artikel 5 _Problemlösungen_
-1. Selbstmord ist kein Weg Probleme lösen. Verstöße werden mit Steinigung geahndet.
+1. Selbstmord ist kein Weg Probleme zu lösen. Verstöße werden mit Steinigung geahndet.
 2. "If it ain't broke, don't fix it!", wie der Russe sagt.
