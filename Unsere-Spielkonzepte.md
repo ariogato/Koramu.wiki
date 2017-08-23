@@ -35,3 +35,5 @@ Jegliche Kollision in unserem Spiel wird über die Kollision von Rechtecken mode
 
 Die Rechtecke sind alle "axis-aligned" (entlang der Koordinatenachsen ausgerichtet), Kollision kann also nach folgendem Prinzip ermittelt werden:
 ![Rectangle Collision](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/collision_detection.PNG)
+
+Wurde eine Kollision erkannt, so wird die Bewegung des Objekts in diese Richtung rückgängig gemacht.
