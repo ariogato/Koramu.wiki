@@ -31,5 +31,7 @@ Das Rendern der Spielumgebung geschieht nach folgendem Schema:
 ![Rendern](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Rendern_Map.png)
 
 # Collision Detection
-Jegliche Kollision in unserem Spiel wird über die Kollision von Rechtecken modelliert. So besitzen Spielobjekte Kollisionsrechtecke. Tiles mit denen Kollision stattfindet werden in "Tiled" im "CollisionLayer" plaziert. Soll nicht mit dem gesamten Tile Kollision stattfinden, so müssen zusätzlich in "Tiled" Kollisionsboxen definiert werden (Tiled -> Tilesets -> Tileset mit dem gewünschten Tile -> Tileset bearbeiten -> Tile auswählen -> Kachelkollisionseditor am rechten Rand).
+Jegliche Kollision in unserem Spiel wird über die Kollision von Rechtecken modelliert. So besitzen Spielobjekte Kollisionsrechtecke. Tiles mit denen Kollision stattfindet werden in "Tiled" im "CollisionLayer" plaziert. Soll nicht mit dem gesamten Tile kollidiert werden, so müssen zusätzlich in "Tiled" Kollisionsboxen definiert werden (Tiled -> Tilesets -> Tileset mit dem gewünschten Tile -> Tileset bearbeiten -> Tile auswählen -> Kachelkollisions-Editor am rechten Rand).
+
+Die Rechtecke sind alle "axis-aligned" (entlang der Koordinatenachsen ausgerichtet), Kollision kann also nach folgendem Prinzip ermittelt werden:
 ![Rectangle Collision](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/collision_detection.PNG)
