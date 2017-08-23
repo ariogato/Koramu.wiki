@@ -23,10 +23,8 @@ Unser Produkt ist ein 2D-Spiel. Zur Umsetzung der Map verwenden wir das Konzept 
 Aus dem Klassendiagramm wird die Zusammensetzung unserer Map ersichtlich:
 
 ![Map Struktur](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Environment_Classes.PNG)
-
 (Anmerkung: "GameState" verwaltet einen Stapel aus "Map"s)
 
 
 Das Rendern der Spielumgebung geschieht nach folgendem Schema: 
-
 ![Rendern](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Rendern_Map.png)
