@@ -1,6 +1,7 @@
 # Inhaltsverzeichnis
 * [State Machine](#state-machine)
 * [Map](#map)
+* [Collision Detection](#collision-detection)
 
 # State Machine
 
@@ -28,3 +29,5 @@ Aus dem Klassendiagramm wird die Zusammensetzung unserer Map ersichtlich:
 
 Das Rendern der Spielumgebung geschieht nach folgendem Schema: 
 ![Rendern](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Rendern_Map.png)
+
+# Collision Detection
