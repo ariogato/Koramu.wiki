@@ -31,3 +31,5 @@ Das Rendern der Spielumgebung geschieht nach folgendem Schema:
 ![Rendern](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/Rendern_Map.png)
 
 # Collision Detection
+
+![Rectangle Collision](https://github.com/ariogato/Koramu/blob/master/Diagramme/Bilder/collision_detection.PNG)
