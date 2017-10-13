@@ -4,6 +4,7 @@
 * [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 * [UMLet](http://www.umlet.com/umlet_14_2/umlet-standalone-14.2.zip)
 * [Tiled](https://thorbjorn.itch.io/tiled/download/eyJleHBpcmVzIjoxNDgyMzU4NjA0LCJpZCI6Mjg3Njh9.Rr9C%2bpoI8oKVgB8oDoEHL36GGcc%3d)
+* [Lua Extension für Visual Studio](https://marketplace.visualstudio.com/items?itemName=VisualCPPTeam.VisualStudioExtensionforLua)
 
 ## Visual Studio installieren
 
@@ -45,3 +46,6 @@ Ihr müsst eigentlich __nichts installieren__. Einfach die heruntergeladenen .zi
 
 ## Tiled
 Einfach irgendwo installieren und ihr seid good to go.
+
+## Lua Extension für Visual Studio
+Herunterladen und Ausführen.
