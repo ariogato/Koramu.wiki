@@ -22,6 +22,7 @@ Die Teilnehmer haben in mehr oder weniger freier Selbstbestimmung die Zielsetzun
 3. Jene Methoden in Klassen, die einem zusammengehörigen Zweck dienen oder in sonstiger Weise ähnlich sind, werden mit nur einem Zeilenumbruch voneinander getrennt.
 4. Geschweifte Klammern beanspruchen nur dann keine eigene Zeile, wenn die Definition des Elementes in der Zeile der Deklaration erfolgen kann.
 5. Für sämtliche Bezeichner ist die englische Sprache zu verwenden.
+6. script ::= S* (k | c) ript
 
 ## Artikel 3 _Git spezifisches_
 1. Einer Commit Nachricht ist, sofern vorhanden, die Nummer des bearbeiteten Tickets voranzustellen
