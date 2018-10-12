@@ -30,7 +30,7 @@ Hierbei bitte Visual Studio Community auswählen.
    2. Nen sinnvollen Titel auswählen und euren public key in das untenstehende Textfeld einfügen. <br/>(__Tipp:__ Die Datei könnt ihr einfach mit dem Editor öffnen.)
 
 ## Sourcetree einrichten
-1. Sofern noch nicht geschehen, erstellt euch bitte einen kostenlosen Sourcetree bzw. Atlassion Account. Bei der                     Installation von Sourcetree werdet ihr dazu aufgefordert.
+1. Sofern noch nicht geschehen, erstellt euch bitte einen kostenlosen Sourcetree bzw. Atlassian Account. Bei der                     Installation von Sourcetree werdet ihr dazu aufgefordert.
 2. Ihr müsst noch dafür sorgen, dass euer Key in Sourcetree zur Verfügung steht. Damit ihr nicht jedes mal manuell den Key laden müsst befolgt die Anweisungen [auf dieser Website](http://www.fragenportal.eu/putty-systemstart-pageant-autostart/) (Im Video unten wird es auch nochmal ganz gut erklärt).
 2. Öffnet Sourcetree und klickt oben auf _Klonen/Neu_.
 3. Im Dialog gebt unter _Source Pfad / URL_ den Link zum Repository ein: `git@github.com:ariogato/Koramu.git`<br/>
